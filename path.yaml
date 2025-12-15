@@ -1,0 +1,13 @@
+- load_const:
+    addr: 100
+    const: 12345
+- load_const:
+    addr: 101
+    const: 67890
+- mem_read:
+    dst: 200
+    src: 100
+#- popcnt:
+#    dst: 300
+#    base: 200
+#    offset: 10
